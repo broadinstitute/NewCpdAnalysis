@@ -455,19 +455,6 @@ task cellprofiler_pipeline_task {
 
 
 
-    PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/callbarcodes2.py"
-    PLUG_PATH="${PLUG_DIR}/callbarcodes2.py"
-
-    if ! curl -L --fail -o "$PLUG_PATH" "$PLUG_URL" 2>/dev/null; then
-        if ! wget -qO "$PLUG_PATH" "$PLUG_URL" 2>/dev/null; then
-            echo "ERROR: Could not download callbarcodes2.py from $PLUG_URL" >&2
-            exit 1
-        fi
-    fi
-    echo "callBarcodes2 installed"
-
-
-
     
     PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/compensatecolors.py"
     PLUG_PATH="${PLUG_DIR}/compensatecolors.py"
