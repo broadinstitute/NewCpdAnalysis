@@ -414,7 +414,7 @@ task cellprofiler_pipeline_task {
 
 
 
-    PLUG_URL="https://raw.githubusercontent.com/broadinstitute/OPS_NewAnalysis/refs/heads/main/cp_plugin/runcellpose.py"
+    PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/runcellpose.py"
     PLUG_DIR="$(pwd)/cp_plugins"
     PLUG_PATH="${PLUG_DIR}/runcellpose.py"
 
@@ -428,7 +428,7 @@ task cellprofiler_pipeline_task {
     echo "runcellpose installed"
     
     python3 -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu "torch==2.4.1"
-    python3 -m pip install --no-cache-dir "cellpose==2.3.2"
+    python3 -m pip install --no-cache-dir "cellpose==3.1.1.3"
     
     python3 - <<'PY'
     try:
@@ -442,7 +442,7 @@ task cellprofiler_pipeline_task {
       
 
    
-    PLUG_URL="https://raw.githubusercontent.com/broadinstitute/OPS_NewAnalysis/refs/heads/main/cp_plugin/callbarcodes.py"
+    PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/callbarcodes.py"
     PLUG_PATH="${PLUG_DIR}/callbarcodes.py"
 
     if ! curl -L --fail -o "$PLUG_PATH" "$PLUG_URL" 2>/dev/null; then
@@ -455,7 +455,7 @@ task cellprofiler_pipeline_task {
 
 
 
-    PLUG_URL="https://raw.githubusercontent.com/broadinstitute/OPS_NewAnalysis/refs/heads/main/cp_plugin/callbarcodes2.py"
+    PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/callbarcodes2.py"
     PLUG_PATH="${PLUG_DIR}/callbarcodes2.py"
 
     if ! curl -L --fail -o "$PLUG_PATH" "$PLUG_URL" 2>/dev/null; then
@@ -469,7 +469,7 @@ task cellprofiler_pipeline_task {
 
 
     
-    PLUG_URL="https://raw.githubusercontent.com/broadinstitute/OPS_NewAnalysis/refs/heads/main/cp_plugin/compensatecolors.py"
+    PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/compensatecolors.py"
     PLUG_PATH="${PLUG_DIR}/compensatecolors.py"
 
     if ! curl -L --fail -o "$PLUG_PATH" "$PLUG_URL" 2>/dev/null; then
