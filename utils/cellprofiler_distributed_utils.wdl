@@ -414,7 +414,7 @@ task cellprofiler_pipeline_task {
 
 
 
-    PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/runcellpose.py"
+    PLUG_URL="https://raw.githubusercontent.com/broadinstitute/OPS_NewAnalysis/refs/heads/main/cp_plugin/runcellpose.py"
     PLUG_DIR="$(pwd)/cp_plugins"
     PLUG_PATH="${PLUG_DIR}/runcellpose.py"
 
@@ -442,7 +442,7 @@ task cellprofiler_pipeline_task {
       
 
    
-    PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/callbarcodes.py"
+    PLUG_URL="https://raw.githubusercontent.com/broadinstitute/OPS_NewAnalysis/refs/heads/main/cp_plugin/callbarcodes.py"
     PLUG_PATH="${PLUG_DIR}/callbarcodes.py"
 
     if ! curl -L --fail -o "$PLUG_PATH" "$PLUG_URL" 2>/dev/null; then
@@ -456,7 +456,7 @@ task cellprofiler_pipeline_task {
 
 
     
-    PLUG_URL="https://raw.githubusercontent.com/CellProfiler/CellProfiler-plugins/refs/heads/master/active_plugins/compensatecolors.py"
+    PLUG_URL="https://raw.githubusercontent.com/broadinstitute/OPS_NewAnalysis/refs/heads/main/cp_plugin/compensatecolors.py"
     PLUG_PATH="${PLUG_DIR}/compensatecolors.py"
 
     if ! curl -L --fail -o "$PLUG_PATH" "$PLUG_URL" 2>/dev/null; then
