@@ -343,7 +343,7 @@ task cellprofiler_pipeline_task {
     File cppipe_file
 
     # Docker image
-    String? cellprofiler_docker_image = "cellprofiler/cellprofiler:4.2.1"
+    String? cellprofiler_docker_image = "ybryan3/cellprofiler-cached:4.2.8"
 
     # Hardware-related inputs
     Int hardware_preemptible_tries = 2
@@ -426,9 +426,6 @@ task cellprofiler_pipeline_task {
         fi
     fi
     echo "runcellpose installed"
-    
-    python3 -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu "torch==2.4.1"
-    python3 -m pip install --no-cache-dir "cellpose==3.1.1.3"
     
     python3 - <<'PY'
     try:
